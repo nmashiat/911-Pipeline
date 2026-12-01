@@ -1,10 +1,4 @@
 load_date,comparison,source_count,target_count,variance_pct,status
-2026-11-21,api_vs_raw,975,975,0.0,PASS
-2026-11-21,raw_vs_staging,975,975,0.0,PASS
-2026-11-21,staging_vs_fact,975,975,0.0,PASS
-2026-11-22,api_vs_raw,974,974,0.0,PASS
-2026-11-22,raw_vs_staging,974,974,0.0,PASS
-2026-11-22,staging_vs_fact,974,974,0.0,PASS
 2026-11-23,api_vs_raw,1083,1083,0.0,PASS
 2026-11-23,raw_vs_staging,1083,1083,0.0,PASS
 2026-11-23,staging_vs_fact,1083,1083,0.0,PASS
@@ -23,3 +17,9 @@ load_date,comparison,source_count,target_count,variance_pct,status
 2026-11-28,api_vs_raw,946,946,0.0,PASS
 2026-11-28,raw_vs_staging,946,946,0.0,PASS
 2026-11-28,staging_vs_fact,946,946,0.0,PASS
+2026-11-29,api_vs_raw,1136,1136,0.0,PASS
+2026-11-29,raw_vs_staging,1136,1136,0.0,PASS
+2026-11-29,staging_vs_fact,1136,1136,0.0,PASS
+2026-11-30,api_vs_raw,83,83,0.0,PASS
+2026-11-30,raw_vs_staging,83,83,0.0,PASS
+2026-11-30,staging_vs_fact,83,83,0.0,PASS
